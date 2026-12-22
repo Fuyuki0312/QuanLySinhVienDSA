@@ -1,4 +1,4 @@
-\# Hệ thống quản lý điểm sinh viên
+# Hệ thống quản lý điểm sinh viên
 
 
 
@@ -6,19 +6,19 @@
 
 
 
-\## 1. Thông tin nhóm
+## 1. Thông tin nhóm
 
 
 
-\*\*Tên nhóm:\*\* nhóm 1
+**Tên nhóm:** nhóm 1
 
 
 
-\*\*Đề tài 14:\*\* Quản lý điểm sinh viên
+**Đề tài 14:** Quản lý điểm sinh viên
 
 
 
-\## 2. Danh sách thành viên
+## 2. Danh sách thành viên
 
 
 
@@ -36,7 +36,7 @@
 
 
 
-\## 3. Giới thiệu đề tài
+## 3. Giới thiệu đề tài
 
 
 
@@ -46,19 +46,19 @@ Chương trình quản lý thông tin và điểm sinh viên,
 
 
 
-\## 4. Chức năng chính
+## 4. Chức năng chính
 
 
 
-\- Quản lý thông tin sinh viên.
+- Quản lý thông tin sinh viên.
 
-\- Tìm kiếm và lọc sinh viên.
+- Tìm kiếm và lọc sinh viên.
 
-\- Thống kê kết quả học tập.
+- Thống kê kết quả học tập.
 
-\- Đo và so sánh hiệu năng các thuật toán sắp xếp.
+- Đo và so sánh hiệu năng các thuật toán sắp xếp.
 
-\- Đo và so sánh hiệu năng các thuật toán tìm kiếm.
+- Đo và so sánh hiệu năng các thuật toán tìm kiếm.
 
-\- Nhập và xuất dữ liệu CSV.
+- Nhập và xuất dữ liệu CSV.
 
