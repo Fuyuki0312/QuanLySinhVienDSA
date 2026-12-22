@@ -38,20 +38,20 @@ public class SortingMenu {
         System.out.println("10. Doi tieu chi sap xep (GPA / Lop->GPA / Ten->MSSV / MSSV)");
         System.out.println("0. Back");
 
-        int choice = readValidChoice(sc, 0, 11);
+        int choice = readValidChoice(sc, 0, 10);
 
         if (choice == 0) {
             backStack.pollLast();
             return;
         }
 
-        if (choice == 10) {
+        if (choice == 9) {
             ascending = !ascending;
             System.out.println("Da chuyen chieu sap xep sang: " + (ascending ? "Tang dan" : "Giam dan") + ".");
             return;
         }
 
-        if (choice == 11) {
+        if (choice == 10) {
             System.out.println("Chon tieu chi sap xep:");
             System.out.println("1. GPA4 -> GPA10 (mac dinh)");
             System.out.println("2. Lop -> GPA4 -> GPA10");
@@ -65,13 +65,6 @@ public class SortingMenu {
                 case 4: criteria = Sort.SortCriteria.MSSV; break;
             }
             System.out.println("Da chuyen tieu chi sang: " + criteria.label);
-            return;
-        }
-
-        if (choice == 9) {
-            // TODO (thanh vien phu trach nut All): goi ham chay tat ca thuat toan o day.
-            // Ten ham do nguoi phu trach tu dat; menu nay khong tu y goi ham nao khac.
-            System.out.println("Chuc nang All dang duoc phat trien.");
             return;
         }
 

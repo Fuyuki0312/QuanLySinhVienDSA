@@ -12,7 +12,7 @@ import java.util.Scanner;
  */
 public class Main {
 
-    public static void main() {
+    public static void main(String[] args) {
         ArrayList<Student> students = new ArrayList<>();
         HashMap<String, Student> studentMap = new HashMap<>();
         ArrayDeque<String> backStack = new ArrayDeque<>();
