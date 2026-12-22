@@ -20,19 +20,13 @@
 
 ## 2. Danh sách thành viên
 
+Nguyễn Huỳnh Đăng Khánh 25110097  
 
+Đào Đức Mạnh 25110266  
 
-| STT | MSSV | Họ và tên | Vai trò |
+Nguyễn Đỗ Trung Nghĩa 22110188  
 
-|-----|------|-----------|---------|
-
-| 1 | 25110097 | Nguyễn Huỳnh Đăng Khánh | Nhóm trưởng |
-
-| 2 | 25110266 | Đào Đức Mạnh | Thành viên |
-
-| 3 | 22110188 | Nguyễn Đỗ Trung Nghĩa | Thành viên |
-
-| 4 | 25110264 | Hồ Minh Luân | Thành viên |
+Hồ Minh Luân 25110264  
 
 
 
