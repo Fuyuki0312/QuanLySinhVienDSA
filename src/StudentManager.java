@@ -100,17 +100,17 @@ public class StudentManager {
     }
 
     // Binary Search tim vi tri chen - O(log n)
-    // Tim vi tri dau tien ma phan tu do KHONG dung truoc sinh vien moi
-    // (bang nhau thi chen vao sau cac phan tu bang)
     private int findInsertIndex(Student s) {
         int low = 0;
         int high = students.size();
         while (low < high) {
             int mid = (low + high) / 2;
-            if (comesBefore(students.get(mid), s) || !comesBefore(s, students.get(mid))) {
-                low = mid + 1;   // students[mid] dung truoc hoac bang s -> s nam ben phai
+            Student current = students.get(mid);
+
+            if (comesBefore(s, current)) {
+                high = mid;
             } else {
-                high = mid;      // s phai dung truoc students[mid]
+                low = mid + 1;
             }
         }
         return low;
