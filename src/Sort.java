@@ -219,18 +219,6 @@ public class Sort {
         return elapsedTime;
     }
 
-    // Tra ve ban sao danh sach da sap xep bang chinh Merge Sort tu cai dat (dung de hien thi ket qua tren Web)
-    public static ArrayList<Student> mergeSortCopy(ArrayList<Student> students, boolean ascending, SortCriteria criteria) {
-        Student[] arr = students.toArray(new Student[0]);
-        Student[] tmp = new Student[arr.length];
-        mergeSortRange(arr, tmp, 0, arr.length - 1, criteria, ascending);
-        ArrayList<Student> res = new ArrayList<>(arr.length);
-        for (Student s : arr) {
-            res.add(s);
-        }
-        return res;
-    }
-
     private static void mergeSortRange(Student[] a, Student[] tmp, int lo, int hi, SortCriteria criteria, boolean ascending) {
         if (lo >= hi) {
             return;

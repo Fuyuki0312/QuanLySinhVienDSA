@@ -315,8 +315,6 @@ public class StudentManager {
         return low;
     }
 
-    // Loc theo nguong GPA4 - O(log n + k) voi k la so phan tu trich ra
-    // atLeast = true: lay gpa4 >= threshold; false: lay gpa4 < threshold
     public ArrayList<Student> filterByGpa4(double threshold, boolean atLeast) {
         int boundary = findBoundary(threshold);
         ArrayList<Student> result = new ArrayList<>();
@@ -328,8 +326,6 @@ public class StudentManager {
         return result;
     }
 
-    // Thong ke theo lop - O(n + c log c) voi c la so lop
-    // Gom: si so, GPA4 TB, GPA10 TB, so SV canh bao hoc vu (GPA4 < 2.0)
     public ArrayList<ClassStat> getClassStatistics() {
         // dung mang double[4] cho moi lop: [0]=count, [1]=sumGpa4, [2]=sumGpa10, [3]=warningCount
         TreeMap<String, double[]> acc = new TreeMap<>();
