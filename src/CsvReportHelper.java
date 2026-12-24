@@ -37,13 +37,6 @@ public class CsvReportHelper {
         }
     }
 
-    // Doc tu chuoi noi dung CSV (dung cho Web upload)
-    public static ImportResult importFromContent(String csvContent, StudentManager manager) throws IOException {
-        try (BufferedReader br = new BufferedReader(new StringReader(csvContent == null ? "" : csvContent))) {
-            return importFromReader(br, manager);
-        }
-    }
-
     private static ImportResult importFromReader(BufferedReader br, StudentManager manager) throws IOException {
         int added = 0;
         int duplicates = 0;
@@ -128,15 +121,6 @@ public class CsvReportHelper {
         try (BufferedWriter bw = Files.newBufferedWriter(outputPath, StandardCharsets.UTF_8)) {
             writeReportCsv(bw, manager);
         }
-    }
-
-    // Tao noi dung bao cao CSV dang byte UTF-8 (dung cho Web tai file)
-    public static byte[] buildReportCsvBytes(StudentManager manager) throws IOException {
-        java.io.StringWriter sw = new java.io.StringWriter(8192);
-        try (BufferedWriter bw = new BufferedWriter(sw)) {
-            writeReportCsv(bw, manager);
-        }
-        return sw.toString().getBytes(StandardCharsets.UTF_8);
     }
 
     // Ghi 3 phan bao cao trong 1 file CSV (co UTF-8 BOM de Excel hien tieng Viet dung dau):
