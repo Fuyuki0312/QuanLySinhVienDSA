@@ -4,6 +4,7 @@
 
 ## 1. Thông tin nhóm
 
+- Lớp: 01
 - Tên nhóm: Nhóm 1
 - Đề tài 14: Quản lý điểm sinh viên
 
