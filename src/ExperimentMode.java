@@ -101,8 +101,9 @@ public class ExperimentMode {
             if (!studentMap.containsKey(mssv)) {
                 String name = "Student_" + mssv;
                 String className = SIMULATED_CLASSES[rand.nextInt(SIMULATED_CLASSES.length)];
-                double gpa4 = Math.round(rand.nextDouble() * 400.0) / 100.0;
-                double gpa10 = Math.round(rand.nextDouble() * 1000.0) / 100.0;
+                double gpa = rand.nextDouble();
+                double gpa4 = Math.round(gpa * 400.0) / 100.0;
+                double gpa10 = Math.round(gpa * 1000.0) / 100.0;
 
                 Student newStudent = new Student(mssv, name, className, gpa4, gpa10);
                 students.add(newStudent);
